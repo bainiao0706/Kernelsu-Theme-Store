@@ -73,7 +73,7 @@
 
 - **[@bainiao0706](https://github.com/bainiao0706)** — 作者 / 主导开发（[酷安个人主页](https://www.coolapk.com/u/34045139)）
 - **[@SukiSU-Nova](https://github.com/SukiSU-Nova)** — 核心灵感与主题生态参考
-- **[@ItosEO](https://github.com/ItosEO)** — COUI 视觉风格与交互细节参考
+- **[@ItosEO](https://github.com/ItosEO)** — COUI 视觉风格与交互细节参考（[酷安个人主页](https://www.coolapk.com/u/3287595)）
 
 ---
 
