@@ -1,0 +1,2 @@
+-keep class com.sukisu.theme.lsposed.xposed.** { *; }
+-dontwarn de.robv.android.xposed.**

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KernelSU Theme Store</string>
+    <string name="xposed_description">Port SukiSU-Nova Theme Store, Theme Packages (.ksutheme/.zip), Appearance Overlay, and Custom Wallpapers to KernelSU</string>
+</resources>

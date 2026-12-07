@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="xposed_scope">
+        <item>me.weishu.kernelsu</item>
+        <item>me.weishu.kernelsu.pr</item>
+        <item>com.android.shell</item>
+        <item>org.lsposed.manager</item>
+        <item>com.ksu.bainiao</item>
+    </string-array>
+</resources>
